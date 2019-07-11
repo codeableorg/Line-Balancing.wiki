@@ -2,7 +2,7 @@
 
 - CarlosA
 - Cesar
-- Deivy
+- Deyvi
 
 **Qué hicieron ayer?**
 
