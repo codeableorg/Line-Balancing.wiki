@@ -5,19 +5,19 @@
 - Cesar
 - Deivy
 
-**Qué hicieron ayer?**
+**¿Qué hicieron ayer?**
 
 - CarlosA: 
 - Cesar: 
 - Deivy: 
 
-**Qué harán hoy?**
+**¿Qué harán hoy?**
 
 - CarlosA: 
 - Cesar: 
 - Deivy: 
 
-**Algún bloque?**
+**¿Algún bloque?**
 
 - CarlosA: 
 - Cesar: 
