@@ -12,7 +12,7 @@
 
 **¿Qué harán hoy?**
 
-- CarlosS: Scoreboard con data traina de Firebase
+- CarlosS: Leaderboard con data traida de Firebase
 - Cesar: Hacer cálculo en Frontend de los resultados
 - Paulo: Diseño de UI en Figma
 
