@@ -1,25 +1,25 @@
 ```markdown
 **Asistentes:**
 
-- CarlosA
+- CarlosS
 - Cesar
-- Deivy
+- Paulo
 
 **¿Qué hicieron ayer?**
 
-- CarlosA: 
+- CarlosS: 
 - Cesar: 
-- Deivy: 
+- Paulo: 
 
 **¿Qué harán hoy?**
 
-- CarlosA: 
+- CarlosS: 
 - Cesar: 
-- Deivy: 
+- Paulo: 
 
 **¿Algún bloque?**
 
 - CarlosA: 
 - Cesar: 
-- Deivy: 
+- Paulo: 
 ```
